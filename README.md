@@ -1,4 +1,4 @@
-# Automated CI/CD Pipeline Using Jenkins, GitHub,  Flask, Pytest, and Docker
+#  CI/CD Pipeline Using Jenkins, GitHub,  Flask, Pytest, and Docker
 
 A beginner-friendly DevOps project that demonstrates how Jenkins can automate Python dependency installation, application testing, and Docker image creation.
 
