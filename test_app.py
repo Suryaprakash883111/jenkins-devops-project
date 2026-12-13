@@ -35,4 +35,4 @@ def test_version_endpoint():
 
     assert response.status_code == 200
     assert response.json["application"] == "DevOps CI/CD Demo"
-    assert response.json["version"] == "1.0.00"  
+    assert response.json["version"] == "1.0.0"  
